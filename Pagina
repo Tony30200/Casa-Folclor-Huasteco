@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sabor Huasteco</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #fff8f0;
+      color: #333;
+    }
+
+    header {
+      background-color: #e63946;
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+
+    header p {
+      font-style: italic;
+    }
+
+    nav {
+      background-color: #f1a208;
+      display: flex;
+      justify-content: center;
+      padding: 0.5rem;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 1rem;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      padding: 2rem;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    h2 {
+      color: #e63946;
+    }
+
+    ul {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    ul li::before {
+      content: "🌶️ ";
+    }
+
+    footer {
+      background-color: #222;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Sabor Huasteco</h1>
+    <p>¡Sabores ancestrales en cada bocado!</p>
+  </header>
+
+  <nav>
+    <a href="#nosotros">Sobre Nosotros</a>
+    <a href="#menu">Menú</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <section id="nosotros">
+    <h2>Sobre Nosotros</h2>
+    <p>Somos un restaurante familiar que celebra la riqueza gastronómica y cultural de la Huasteca. Cada platillo es una muestra de nuestras raíces, nuestra música y nuestra calidez.</p>
+  </section>
+
+  <section id="menu">
+    <h2>Menú Destacado</h2>
+    <ul>
+      <li>Enchiladas huastecas</li>
+      <li>Zacahuil tradicional</li>
+      <li>Bocoles de frijol</li>
+      <li>Caldo loco</li>
+      <li>Atole de masa</li>
+    </ul>
+  </section>
+
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <p>📍 Calle Tradición 123, Ciudad Valles, SLP</p>
+    <p>📱 Tel: 481-123-4567</p>
+    <p>📧 contacto@saborhuasteco.com</p>
+  </section>
+
+  <footer>
+    &copy; 2025 Sabor Huasteco - Todos los derechos reservados
+  </footer>
+
+</body>
+</html>
